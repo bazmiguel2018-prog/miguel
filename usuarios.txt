@@ -11,7 +11,6 @@ Daniel8aporto1:Daniel8aporto1:2027-03-28:LIBRE
 Daniel9aporto:Daniel9aporto:2027-03-28:LIBRE
 Daniel3aporto:Daniel3aporto:2027-03-28:LIBRE
 Leonaporto1:Leonaporto1:2027-03-28:0bd8cce8022c82bc
-Omarprueba:Omarprueba4:2026-12-28:LIBRE
 Juanprueba2:Juanprueba2:2026-12-28:LIBRE
 Gabriel89:Pruebagabriel89:2026-12-28:LIBRE
 Juan1prueba:Juan1prueba:2026-12-28:7a5a59ae490b906b
