@@ -7,5 +7,4 @@ Jonaaporto:Jona-aporto:2027-03-27:8f63727bbd15ee6a
 Josesuaresaporte:Josesuaresaporto:2027-04-26:b666816c6e623840
 Suaresaporte:Suaresmeaporto:2027-04-26:5459091a49343944
 Daniel8aporto:Daniel8aporto:2027-03-28:c47ffb2ed31fd053
-Daniel9aporto:Daniel9aporto:2027-03-28:LIBRE
 Leonaporto1:Leonaporto1:2027-03-28:0bd8cce8022c82bc
