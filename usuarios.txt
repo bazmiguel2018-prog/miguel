@@ -18,3 +18,4 @@ Prueba3:Prueba3:2027-01-08:331e8885d14561c0
 Prueba4:Prueba4:2027-01-08:LIBRE
 Prueba29:Prueba29:2027-01-09:eb043b58edf964db
 Prueba30:Prueba30:2027-01-09:f9fbcc6f787ace83
+Arturo1$50:Clientearturo1$50:2027-01-09:LIBRE
