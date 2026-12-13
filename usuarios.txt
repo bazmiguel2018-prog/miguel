@@ -17,3 +17,4 @@ Sayanaporto:Sayanaporto:2027-03-04:6b71d751fd7793ee
 Arturo1$50:Clientearturo1$50:2027-01-09:315c773968dfa562
 Arturo2$50:Arturo2$50:2027-01-10:714fb0917507e34f
 Prueba87:Prueba87:2027-01-11:0e3387619e1009b8
+Prueba88:Prueba88:2027-01-12:LIBRE
