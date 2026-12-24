@@ -19,5 +19,4 @@ Arturo2$50:Arturo2$50:2027-02-09:714fb0917507e34f
 Brianaporto:Brianaporto:2027-03-01:0e3387619e1009b8
 Jonaporto2:Jonaporto2:2027-01-13:95dcb5ea0d550106
 Hortencia:Hortencia:2027-06-01:59f08013c969706c
-Prueba128:Prueba128:2027-01-20:LIBRE
 Quesadilla:Quesadilla:2027-03-01:LIBRE
